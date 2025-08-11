@@ -15,4 +15,5 @@ Sebelum menginstal WordPress, pastikan kamu sudah menyiapkan beberapa kebutuhan 
 1. Download wordpress terlebih dahulu di situs resmi Wordpress [Download WordPress](https://wordpress.org/latest.zip)
 2. Extract ke dalam folder project anda, dalam hal ini saya meletakkanya di laragon/www/jago-wp
 ![Letak directory wp](https://raw.githubusercontent.com/okthapian/jago-wordpress/refs/heads/main/Screenshoot/directori-jago-wp.png)
-3. setelah anda siap dengan program wp diatas, lalu anda di haruskan untuk menghubungkan Wordpress anda dengan database yang anda buat, dalam hal ini saya memakai mysql phpmyadmin
+3. setelah anda siap dengan program wp diatas, lalu anda di haruskan untuk menghubungkan Wordpress anda dengan database yang anda buat, dalam hal ini saya memakai mysql phpmyadmin, saya menakan db saya dengan db-jago-wp
+![buat db](raw.githubusercontent.com/okthapian/jago-wordpress/refs/heads/main/Screenshoot/create db jago wp.png)
