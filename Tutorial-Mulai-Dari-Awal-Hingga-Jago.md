@@ -13,3 +13,4 @@ Sebelum menginstal WordPress, pastikan kamu sudah menyiapkan beberapa kebutuhan 
 
 ## Instalasi Wordpress
 1. Download wordpress terlebih dahulu di situs resmi Wordpress [Download WordPress](https://wordpress.org/latest.zip)
+2. Extract ke dalam folder project anda, dalam hal ini saya meletakkanya di laragon/www
