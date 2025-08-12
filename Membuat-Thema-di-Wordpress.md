@@ -85,10 +85,15 @@ Agar tema lebih rapi, biasanya dibuat file terpisah:
 
 mytheme/
 ├── style.css
+
 ├── index.php
+
 ├── header.php
+
 ├── footer.php
+
 ├── functions.php
+
 └── sidebar.php
 
 
