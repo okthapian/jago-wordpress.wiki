@@ -37,3 +37,26 @@ Text Domain: tema-saya
 ```
 
 > Bagian ini wajib agar WordPress mengenali folder sebagai tema.
+
+
+## 3. Membuat index.php
+
+Buat file `index.php` dengan isi minimal versi PHP (dinamis) atau HTML (statik).
+
+---
+
+### Versi Dinamis (PHP)
+```php
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Judul Situs Saya</title>
+</head>
+<body>
+    <h1>Selamat Datang di Situs Saya</h1>
+    <p>Ini adalah contoh tema WordPress sederhana berbasis HTML.</p>
+</body>
+</html>
+'''
