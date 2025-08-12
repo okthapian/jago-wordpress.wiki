@@ -45,7 +45,7 @@ Buat file `index.php` dengan isi minimal versi PHP (dinamis) atau HTML (statik).
 
 ---
 
-### Versi Dinamis (PHP)
+### Versi Test (HTML tanpa PHP)
 ```php
 <!DOCTYPE html>
 <html lang="id">
