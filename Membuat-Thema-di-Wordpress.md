@@ -14,5 +14,7 @@ Setiap tema minimal harus memiliki **dua file**:
 **Contoh struktur awal:**
 
 mytheme/
+
 ├── style.css
+
 └── index.php
