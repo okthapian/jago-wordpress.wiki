@@ -59,4 +59,5 @@ Buat file `index.php` dengan isi minimal versi PHP (dinamis) atau HTML (statik).
     <p>Ini adalah contoh tema WordPress sederhana berbasis HTML.</p>
 </body>
 </html>
+
 '''
