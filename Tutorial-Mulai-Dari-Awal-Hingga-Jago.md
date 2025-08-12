@@ -25,3 +25,7 @@ Sebelum menginstal WordPress, pastikan kamu sudah menyiapkan beberapa kebutuhan 
 5. Buka VS Code atau editor lainnya, dan buat File baru bernama wp-config.php, isikan apa yang ada dalam wp-config-sample.php ke dalam wp-config.php, atau cara mudahnya, rename saja wp-config-sample.php menjadi wp-config.php. lihat gambar di bawah ini
 ![VS Code](https://raw.githubusercontent.com/okthapian/jago-wordpress/refs/heads/main/Screenshoot/buka%20project%20di%20VS%20code.png)
 ![Set Wp Config](https://raw.githubusercontent.com/okthapian/jago-wordpress/refs/heads/main/Screenshoot/set%20wp%20config.png)
+6. Setelah wp-config sudah anda setting, maka selanjutnya adalah kunjungi directory anda di browser, pada poin 1 saya menaruh project saya di jago-wp, maka saya akan mengunjungi http://jago-wp.coom/wp-admin (saya pakai laragon dengan custom host) , jika anda pakai xampp atau tanpa setting host bisa juga kunjungi dengan http:localhost/jago-wp/wp-admin
+![Laragon Host](https://raw.githubusercontent.com/okthapian/jago-wordpress/refs/heads/main/Screenshoot/Setting%20laragon%20host.png)
+Jika wp config anda benar dan database sudah terhubung, maka akan muncul form seperti ini
+![Mulai Install](https://raw.githubusercontent.com/okthapian/jago-wordpress/refs/heads/main/Screenshoot/install%20wp-%20set%20name%20and%20admin%20login.png)
