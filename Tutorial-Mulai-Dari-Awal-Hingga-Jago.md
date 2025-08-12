@@ -17,3 +17,11 @@ Sebelum menginstal WordPress, pastikan kamu sudah menyiapkan beberapa kebutuhan 
 ![Letak directory wp](https://raw.githubusercontent.com/okthapian/jago-wordpress/refs/heads/main/Screenshoot/directori-jago-wp.png)
 3. setelah anda siap dengan program wp diatas, lalu anda di haruskan untuk menghubungkan Wordpress anda dengan database yang anda buat, dalam hal ini saya memakai mysql phpmyadmin, saya menamakan db saya dengan nama **db-jago-wp**
 ![buat db](https://raw.githubusercontent.com/okthapian/jago-wordpress/refs/heads/main/Screenshoot/create%20db%20jago%20wp.png)
+4. Siapkan beberapa hal yang harus anda catat, diantaranya
+* Nama Host : biasanya localhost
+* Nama database: db-jago-wp [database yang kamu buat untuk penyimpanan data wp mu]
+* Nama User: defaultnya biasanya root
+* Password: password akun database anda (jika default biasanya kosong)
+5. Buka VS Code atau editor lainnya, dan buat File baru bernama wp-config.php, isikan apa yang ada dalam wp-config-sample.php ke dalam wp-config.php, atau cara mudahnya, rename saja wp-config-sample.php menjadi wp-config.php. lihat gambar di bawah ini
+![VS Code](https://raw.githubusercontent.com/okthapian/jago-wordpress/refs/heads/main/Screenshoot/buka%20project%20di%20VS%20code.png)
+![Set Wp Config](https://raw.githubusercontent.com/okthapian/jago-wordpress/refs/heads/main/Screenshoot/set%20wp%20config.png)
