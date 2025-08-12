@@ -13,7 +13,7 @@ Setiap tema minimal harus memiliki **dua file**:
 
 **Contoh struktur awal:**
 
-mytheme/
+thema-jago-wp/
 
 ├── style.css
 
@@ -26,13 +26,13 @@ mytheme/
 Buat file `style.css` di folder tema, lalu isi dengan:
 ```css
 /*
-Theme Name: Tema Saya
+Theme Name: Tema Jago WP
 Theme URI: https://github.com/okthapian/jago-wordpress/
 Author: okthapian
 Author URI: https://github.com/okthapian/
 Description: Tema WordPress buatan sendiri versi pertamaku
 Version: 1.0
-Text Domain: tema-saya
+Text Domain: thema-jago-wp
 */
 ```
 
@@ -83,7 +83,8 @@ Agar tema lebih rapi, biasanya dibuat file terpisah:
 
 **Contoh struktur lebih lengkap:**
 
-mytheme/
+thema-jago-wp/
+
 ├── style.css
 
 ├── index.php
