@@ -29,3 +29,5 @@ Sebelum menginstal WordPress, pastikan kamu sudah menyiapkan beberapa kebutuhan 
 ![Laragon Host](https://raw.githubusercontent.com/okthapian/jago-wordpress/refs/heads/main/Screenshoot/Setting%20laragon%20host.png)
 Jika wp config anda benar dan database sudah terhubung, maka akan muncul form seperti ini
 ![Mulai Install](https://raw.githubusercontent.com/okthapian/jago-wordpress/refs/heads/main/Screenshoot/install%20wp-%20set%20name%20and%20admin%20login.png)
+7. Isi form sesuai apa yang diminta, lalu klik install wordpress, jika sukses maka lanjut ke form login, dan jika login anda sukses maka anda akan diarahkan di halaman dashboard. jika tampilan anda seperti ini , artinya instalasi berhasil, dan anda sukses login, halaman admin berhasil dibuat.
+![Sukses](https://raw.githubusercontent.com/okthapian/jago-wordpress/refs/heads/main/Screenshoot/sukses%20install%20dan%20login.png)
