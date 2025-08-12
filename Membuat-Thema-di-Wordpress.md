@@ -61,3 +61,49 @@ Buat file `index.php` dengan isi minimal versi PHP (dinamis) atau HTML (statik).
 </html>
 
 ```
+
+## 4. Mengaktifkan Tema
+1. Salin folder tema ke `wp-content/themes/`.
+2. Buka **Dashboard WordPress** → **Appearance (Tampilan)** → **Themes**.
+3. Pilih tema yang baru dibuat → **Activate**.
+
+---
+
+## 5. Menambahkan File Tambahan
+Agar tema lebih rapi, biasanya dibuat file terpisah:
+
+| File           | Fungsi |
+| -------------- | ------ |
+| `header.php`   | Bagian atas halaman (logo, menu, tag `<head>`). |
+| `footer.php`   | Bagian bawah halaman (copyright, script). |
+| `functions.php`| Tempat menambahkan fungsi & fitur tambahan. |
+| `sidebar.php`  | Sidebar dengan widget atau menu tambahan. |
+| `page.php`     | Template untuk halaman statis. |
+| `single.php`   | Template untuk halaman posting tunggal. |
+
+**Contoh struktur lebih lengkap:**
+
+mytheme/
+├── style.css
+├── index.php
+├── header.php
+├── footer.php
+├── functions.php
+└── sidebar.php
+
+
+---
+
+## 6. Best Practice dalam Membuat Tema
+- Gunakan **tema anak (child theme)** jika memodifikasi tema yang sudah ada.
+- Ikuti standar **WordPress Theme Development**.
+- Pastikan tema **responsive** (mobile-friendly).
+- Gunakan `wp_enqueue_style()` dan `wp_enqueue_script()` untuk memanggil CSS/JS.
+- Uji kompatibilitas di berbagai browser.
+
+---
+
+## 7. Sumber Belajar Tambahan
+- [WordPress Theme Developer Handbook](https://developer.wordpress.org/themes/)
+- [Theme Review Guidelines](https://make.wordpress.org/themes/handbook/review/)
+
