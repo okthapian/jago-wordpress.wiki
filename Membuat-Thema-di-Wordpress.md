@@ -27,12 +27,10 @@ Buat file `style.css` di folder tema, lalu isi dengan:
 ```css
 /*
 Theme Name: Tema Saya
-Theme URI: https://contoh.com
-Author: Nama Kamu
-Author URI: https://contoh.com
-Description: Tema WordPress buatan sendiri
+Theme URI: https://github.com/okthapian/jago-wordpress/
+Author: okthapian
+Author URI: https://github.com/okthapian/
+Description: Tema WordPress buatan sendiri versi pertamaku
 Version: 1.0
-License: GNU General Public License v2 or later
-License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Text Domain: tema-saya
 */
