@@ -1,5 +1,3 @@
-# Mengenal Struktur File WordPress – Simple dan Powerful
-
 WordPress terkenal sebagai CMS (Content Management System) yang **mudah digunakan**, tapi di balik tampilannya yang ramah pengguna, ia memiliki struktur file yang rapi dan fleksibel.  
 Memahami susunannya akan membantu kamu mengelola, memodifikasi, dan mengoptimalkan situs dengan lebih efisien.
 
