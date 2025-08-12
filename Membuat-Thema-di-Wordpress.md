@@ -34,3 +34,4 @@ Description: Tema WordPress buatan sendiri versi pertamaku
 Version: 1.0
 Text Domain: tema-saya
 */
+> Bagian ini wajib agar WordPress mengenali folder sebagai tema.
