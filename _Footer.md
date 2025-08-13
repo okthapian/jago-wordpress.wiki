@@ -1,1 +1,1 @@
-_belajar Wordpress makin mudah bersama Jago-Wordpress by Iqbal Okthapian_
+_belajar Wordpress makin mudah bersama Jago-Wordpress by Iqbal Okthapian , [Daftar Sekarang](https://wa.me/6285606279182?text=saya%20ingin%20daftar%20kelas%20jago%20wordpress)_
