@@ -1,5 +1,6 @@
 # 📚 Belajar Query Simple WordPress
 
+
 `WP_Query` tidak selalu harus dipakai dengan `while` dan `the_post()`.  
 Kalau hanya butuh data mentah, kita bisa langsung ambil dari `$query->posts`.
 ini lebih efisien dan secara performa lebih cepat
