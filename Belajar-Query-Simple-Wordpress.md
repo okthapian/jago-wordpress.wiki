@@ -26,6 +26,20 @@ foreach ($query->posts as $post) {
 
 ```
 
+Ambil semua kategori
+```
+<?php
+$categories = get_terms([
+    'taxonomy'   => 'category',
+    'hide_empty' => false
+]);
+
+foreach ($categories as $cat) {
+    echo '<p>' . $cat->term_id . ' — ' . $cat->name . '</p>';
+}
+?>
+```
+
 ##  Kelebihan Cara Ini
 - ✅ Lebih singkat (tanpa `while` dan `the_post()`).
 - ✅ Data berupa objek `WP_Post` yang bisa langsung diakses.
